@@ -1,0 +1,1201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Smart City IoT Platform - Transforming urban living with intelligent technology">
+    <title>Smart City IoT | Future of Urban Living</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loader-content">
+            <div class="loader-icon">
+                <i class="fas fa-city"></i>
+            </div>
+            <div class="loader-text">SmartCity</div>
+            <div class="loader-bar">
+                <div class="loader-progress"></div>
+            </div>
+            <p class="loader-subtitle">Initializing Future...</p>
+        </div>
+    </div>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <i class="fas fa-city" aria-hidden="true"></i>
+                    <span>SmartCity</span>
+                </div>
+                
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#features" class="nav-link">Features</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                
+                <button class="cta-button" aria-label="Get started with Smart City">
+                    Get Started
+                    <i class="fas fa-arrow-right" aria-hidden="true"></i>
+                </button>
+                
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+            <div class="grid-overlay"></div>
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-bolt"></i>
+                    <span>Powered by IoT</span>
+                </div>
+                
+                <h1 class="hero-title">
+                    <span class="title-line">Building Tomorrow's</span>
+                    <span class="title-line gradient-text">Cities Today</span>
+                </h1>
+                
+                <p class="hero-subtitle">
+                    Harness the power of IoT to create smarter, sustainable, and connected 
+                    urban spaces that improve quality of life for everyone.
+                </p>
+                
+                <div class="hero-buttons">
+                    <button class="primary-button glow-button">
+                        <span>Explore Solutions</span>
+                        <i class="fas fa-rocket" aria-hidden="true"></i>
+                    </button>
+                    <button class="secondary-button">
+                        <span>Watch Demo</span>
+                        <i class="fas fa-play-circle" aria-hidden="true"></i>
+                    </button>
+                </div>
+                
+                <!-- Trust Indicators -->
+                <div class="trust-indicators">
+                    <div class="trust-item">
+                        <div class="trust-number" data-target="500">0</div>
+                        <div class="trust-suffix">+</div>
+                        <div class="trust-label">Cities Worldwide</div>
+                    </div>
+                    <div class="trust-divider"></div>
+                    <div class="trust-item">
+                        <div class="trust-number" data-target="10">0</div>
+                        <div class="trust-suffix">M+</div>
+                        <div class="trust-label">Devices Connected</div>
+                    </div>
+                </div>
+                
+                <div class="scroll-indicator">
+                    <span>Scroll to explore</span>
+                    <i class="fas fa-chevron-down" aria-hidden="true"></i>
+                </div>
+            </div>
+        </div>
+        
+        <div class="floating-elements">
+            <div class="floating-icon" style="top: 20%; left: 10%;">
+                <i class="fas fa-wifi"></i>
+            </div>
+            <div class="floating-icon" style="top: 60%; left: 15%;">
+                <i class="fas fa-microchip"></i>
+            </div>
+            <div class="floating-icon" style="top: 30%; right: 10%;">
+                <i class="fas fa-network-wired"></i>
+            </div>
+            <div class="floating-icon" style="top: 70%; right: 15%;">
+                <i class="fas fa-satellite-dish"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- Live IoT Dashboard -->
+    <section class="iot-dashboard" id="dashboard">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-accent">Live</span> IoT Dashboard
+                </h2>
+                <p class="section-description">
+                    Real-time monitoring of Smart City systems across the globe
+                </p>
+            </div>
+            
+            <div class="dashboard-grid">
+                <!-- Live Stats Cards -->
+                <div class="dashboard-card">
+                    <div class="dashboard-icon">
+                        <i class="fas fa-broadcast-tower"></i>
+                    </div>
+                    <div class="dashboard-value" id="devicesOnline">0</div>
+                    <div class="dashboard-label">Devices Online</div>
+                    <div class="dashboard-trend up">
+                        <i class="fas fa-arrow-up"></i> +2.5% today
+                    </div>
+                </div>
+                
+                <div class="dashboard-card">
+                    <div class="dashboard-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <div class="dashboard-value" id="energySaved">0</div>
+                    <div class="dashboard-suffix">MWh</div>
+                    <div class="dashboard-label">Energy Saved Today</div>
+                    <div class="dashboard-trend up">
+                        <i class="fas fa-arrow-up"></i> +15.3%
+                    </div>
+                </div>
+                
+                <div class="dashboard-card">
+                    <div class="dashboard-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <div class="dashboard-value" id="trafficFlow">0</div>
+                    <div class="dashboard-suffix">%</div>
+                    <div class="dashboard-label">Traffic Efficiency</div>
+                    <div class="dashboard-trend up">
+                        <i class="fas fa-arrow-up"></i> +8.2%
+                    </div>
+                </div>
+                
+                <div class="dashboard-card">
+                    <div class="dashboard-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <div class="dashboard-value" id="co2Saved">0</div>
+                    <div class="dashboard-suffix">tons</div>
+                    <div class="dashboard-label">CO₂ Reduced Today</div>
+                    <div class="dashboard-trend up">
+                        <i class="fas fa-arrow-up"></i> +12.7%
+                    </div>
+                </div>
+            </div>
+            
+            <!-- System Status -->
+            <div class="system-status">
+                <h3 class="status-title">System Status</h3>
+                <div class="status-grid">
+                    <div class="status-item">
+                        <div class="status-indicator green"></div>
+                        <span>Traffic Management</span>
+                        <span class="status-badge operational">Operational</span>
+                    </div>
+                    <div class="status-item">
+                        <div class="status-indicator green"></div>
+                        <span>Waste Management</span>
+                        <span class="status-badge operational">Operational</span>
+                    </div>
+                    <div class="status-item">
+                        <div class="status-indicator green"></div>
+                        <span>Smart Lighting</span>
+                        <span class="status-badge operational">Operational</span>
+                    </div>
+                    <div class="status-item">
+                        <div class="status-indicator yellow"></div>
+                        <span>Energy Grid</span>
+                        <span class="status-badge maintenance">Maintenance</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-accent">Innovative</span> Smart Solutions
+                </h2>
+                <p class="section-description">
+                    Discover how IoT technology is revolutionizing urban infrastructure 
+                    and creating smarter, more sustainable cities.
+                </p>
+            </div>
+            
+            <div class="feature-grid">
+                <!-- Feature Card 1: Smart Traffic Management -->
+                <article class="feature-card" data-tilt>
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <div class="card-icon traffic">
+                            <i class="fas fa-traffic-light"></i>
+                            <div class="icon-pulse"></div>
+                        </div>
+                        
+                        <h3 class="card-title">Smart Traffic Management</h3>
+                        
+                        <p class="card-description">
+                            Revolutionary IoT sensors deployed across intersections collect real-time traffic data, 
+                            enabling AI-powered adaptive signal control systems. Our intelligent traffic management 
+                            reduces congestion by up to 50%, cuts average commute times by 30%, and significantly 
+                            lowers vehicle emissions through optimized traffic flow patterns.
+                        </p>
+                        
+                        <ul class="card-benefits">
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>Real-time traffic monitoring and analytics</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>AI-powered adaptive signal timing</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>50% reduction in congestion hotspots</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>Emergency vehicle priority routing</span>
+                            </li>
+                        </ul>
+                        
+                        <button class="card-button">
+                            Learn More
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Feature Card 2: Smart Waste Management -->
+                <article class="feature-card" data-tilt>
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <div class="card-icon waste">
+                            <i class="fas fa-recycle"></i>
+                            <div class="icon-pulse"></div>
+                            <div class="fill-indicator">
+                                <div class="fill-level"></div>
+                            </div>
+                        </div>
+                        
+                        <h3 class="card-title">Smart Waste Management</h3>
+                        
+                        <p class="card-description">
+                            IoT-enabled waste bins equipped with ultrasonic fill-level sensors and GPS tracking 
+                            revolutionize urban sanitation. Our smart waste management system optimizes collection 
+                            routes in real-time, reducing operational costs by 40% while improving city cleanliness. 
+                            Data-driven insights enable better resource allocation and environmental impact tracking.
+                        </p>
+                        
+                        <ul class="card-benefits">
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>Real-time fill-level monitoring</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>Optimized collection routes with AI</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>40% reduction in operational costs</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>Automated contamination alerts</span>
+                            </li>
+                        </ul>
+                        
+                        <button class="card-button">
+                            Learn More
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </article>
+
+                <!-- Feature Card 3: Smart Lighting -->
+                <article class="feature-card" data-tilt>
+                    <div class="card-glow"></div>
+                    <div class="card-content">
+                        <div class="card-icon lighting">
+                            <i class="fas fa-lightbulb"></i>
+                            <div class="icon-pulse"></div>
+                            <div class="light-rays"></div>
+                        </div>
+                        
+                        <h3 class="card-title">Smart Lighting</h3>
+                        
+                        <p class="card-description">
+                            Next-generation LED streetlights with integrated motion sensors and ambient light detection 
+                            adapt brightness automatically based on real-time conditions. Our smart lighting infrastructure 
+                            delivers 65% energy savings, enhances public safety through consistent illumination, and provides 
+                            remote monitoring capabilities for proactive maintenance and fault detection.
+                        </p>
+                        
+                        <ul class="card-benefits">
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>Adaptive brightness with motion sensors</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>65% energy consumption reduction</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>Remote control and monitoring</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>Predictive maintenance alerts</span>
+                            </li>
+                        </ul>
+                        
+                        <button class="card-button">
+                            Learn More
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Impact Statistics Section -->
+    <section class="impact" id="impact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    Real-World <span class="title-accent">Impact</span>
+                </h2>
+                <p class="section-description">
+                    Our smart city solutions are already transforming urban environments worldwide
+                </p>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-road"></i>
+                    </div>
+                    <div class="stat-number" data-target="50">0</div>
+                    <div class="stat-suffix">%</div>
+                    <div class="stat-label">Traffic Reduction</div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-leaf"></i>
+                    </div>
+                    <div class="stat-number" data-target="65">0</div>
+                    <div class="stat-suffix">%</div>
+                    <div class="stat-label">Energy Savings</div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-city"></i>
+                    </div>
+                    <div class="stat-number" data-target="200">0</div>
+                    <div class="stat-suffix">+</div>
+                    <div class="stat-label">Cities Deployed</div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-number" data-target="50">0</div>
+                    <div class="stat-suffix">M+</div>
+                    <div class="stat-label">People Impacted</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ROI Calculator Section -->
+    <section class="roi-calculator" id="calculator">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    Calculate Your <span class="title-accent">Savings</span>
+                </h2>
+                <p class="section-description">
+                    See the real impact Smart City IoT can have on your budget and environment
+                </p>
+            </div>
+            
+            <div class="calculator-container">
+                <div class="calculator-inputs">
+                    <div class="input-group">
+                        <label for="citySize">City Population</label>
+                        <input type="range" id="citySize" min="50000" max="5000000" value="500000" step="50000">
+                        <span class="input-value" id="citySizeValue">500,000</span>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="streetLights">Number of Street Lights</label>
+                        <input type="range" id="streetLights" min="1000" max="50000" value="10000" step="1000">
+                        <span class="input-value" id="streetLightsValue">10,000</span>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="wasteVehicles">Waste Collection Vehicles</label>
+                        <input type="range" id="wasteVehicles" min="10" max="500" value="100" step="10">
+                        <span class="input-value" id="wasteVehiclesValue">100</span>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="trafficSignals">Traffic Signals</label>
+                        <input type="range" id="trafficSignals" min="50" max="2000" value="500" step="50">
+                        <span class="input-value" id="trafficSignalsValue">500</span>
+                    </div>
+                    
+                    <button class="calculate-btn" id="calculateBtn">
+                        <i class="fas fa-calculator"></i>
+                        Calculate Savings
+                    </button>
+                </div>
+                
+                <div class="calculator-results">
+                    <h3 class="results-title">Your Potential Savings</h3>
+                    
+                    <div class="result-card">
+                        <div class="result-icon">
+                            <i class="fas fa-dollar-sign"></i>
+                        </div>
+                        <div class="result-content">
+                            <div class="result-value" id="annualSavings">$0</div>
+                            <div class="result-label">Annual Cost Savings</div>
+                        </div>
+                    </div>
+                    
+                    <div class="result-card">
+                        <div class="result-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <div class="result-content">
+                            <div class="result-value" id="energyReduction">0 MWh</div>
+                            <div class="result-label">Energy Reduction</div>
+                        </div>
+                    </div>
+                    
+                    <div class="result-card">
+                        <div class="result-icon">
+                            <i class="fas fa-leaf"></i>
+                        </div>
+                        <div class="result-content">
+                            <div class="result-value" id="co2Reduction">0 tons</div>
+                            <div class="result-label">CO₂ Emissions Prevented</div>
+                        </div>
+                    </div>
+                    
+                    <div class="result-card">
+                        <div class="result-icon">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                        <div class="result-content">
+                            <div class="result-value" id="roiTimeline">0 months</div>
+                            <div class="result-label">ROI Break-Even</div>
+                        </div>
+                    </div>
+                    
+                    <button class="download-btn">
+                        <i class="fas fa-download"></i>
+                        Download Full Report
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global City Explorer -->
+    <section class="city-explorer" id="explorer">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    <span class="title-accent">Global</span> Smart City Network
+                </h2>
+                <p class="section-description">
+                    Explore 200+ cities worldwide that have embraced IoT technology
+                </p>
+            </div>
+            
+            <div class="explorer-container">
+                <div class="explorer-filters">
+                    <button class="filter-btn active" data-region="all">
+                        <i class="fas fa-globe"></i> All Cities
+                    </button>
+                    <button class="filter-btn" data-region="north-america">
+                        <i class="fas fa-map-marker-alt"></i> North America
+                    </button>
+                    <button class="filter-btn" data-region="europe">
+                        <i class="fas fa-map-marker-alt"></i> Europe
+                    </button>
+                    <button class="filter-btn" data-region="asia">
+                        <i class="fas fa-map-marker-alt"></i> Asia
+                    </button>
+                    <button class="filter-btn" data-region="other">
+                        <i class="fas fa-map-marker-alt"></i> Others
+                    </button>
+                </div>
+                
+                <div class="city-grid">
+                    <!-- City Card 1 -->
+                    <div class="city-card" data-region="north-america">
+                        <div class="city-image">
+                            <div class="city-placeholder">
+                                <i class="fas fa-city"></i>
+                            </div>
+                        </div>
+                        <div class="city-info">
+                            <h4 class="city-name">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Austin, TX
+                            </h4>
+                            <p class="city-population">Population: 950,000</p>
+                            <div class="city-stats">
+                                <span class="city-stat">
+                                    <i class="fas fa-traffic-light"></i> Traffic
+                                </span>
+                                <span class="city-stat">
+                                    <i class="fas fa-lightbulb"></i> Lighting
+                                </span>
+                                <span class="city-stat">
+                                    <i class="fas fa-recycle"></i> Waste
+                                </span>
+                            </div>
+                            <div class="city-metrics">
+                                <div class="metric">
+                                    <span class="metric-value">45%</span>
+                                    <span class="metric-label">Traffic ↓</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value">$2.5M</span>
+                                    <span class="metric-label">Saved/year</span>
+                                </div>
+                            </div>
+                            <button class="city-btn">View Case Study</button>
+                        </div>
+                    </div>
+                    
+                    <!-- City Card 2 -->
+                    <div class="city-card" data-region="europe">
+                        <div class="city-image">
+                            <div class="city-placeholder">
+                                <i class="fas fa-city"></i>
+                            </div>
+                        </div>
+                        <div class="city-info">
+                            <h4 class="city-name">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Barcelona, Spain
+                            </h4>
+                            <p class="city-population">Population: 1.6M</p>
+                            <div class="city-stats">
+                                <span class="city-stat">
+                                    <i class="fas fa-recycle"></i> Waste
+                                </span>
+                                <span class="city-stat">
+                                    <i class="fas fa-lightbulb"></i> Lighting
+                                </span>
+                                <span class="city-stat">
+                                    <i class="fas fa-water"></i> Water
+                                </span>
+                            </div>
+                            <div class="city-metrics">
+                                <div class="metric">
+                                    <span class="metric-value">40%</span>
+                                    <span class="metric-label">Cost ↓</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value">€4.2M</span>
+                                    <span class="metric-label">Saved/year</span>
+                                </div>
+                            </div>
+                            <button class="city-btn">View Case Study</button>
+                        </div>
+                    </div>
+                    
+                    <!-- City Card 3 -->
+                    <div class="city-card" data-region="asia">
+                        <div class="city-image">
+                            <div class="city-placeholder">
+                                <i class="fas fa-city"></i>
+                            </div>
+                        </div>
+                        <div class="city-info">
+                            <h4 class="city-name">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Singapore
+                            </h4>
+                            <p class="city-population">Population: 5.7M</p>
+                            <div class="city-stats">
+                                <span class="city-stat">
+                                    <i class="fas fa-traffic-light"></i> Traffic
+                                </span>
+                                <span class="city-stat">
+                                    <i class="fas fa-bolt"></i> Energy
+                                </span>
+                                <span class="city-stat">
+                                    <i class="fas fa-shield-alt"></i> Safety
+                                </span>
+                            </div>
+                            <div class="city-metrics">
+                                <div class="metric">
+                                    <span class="metric-value">60%</span>
+                                    <span class="metric-label">Energy ↓</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value">$15M</span>
+                                    <span class="metric-label">Saved/year</span>
+                                </div>
+                            </div>
+                            <button class="city-btn">View Case Study</button>
+                        </div>
+                    </div>
+                    
+                    <!-- City Card 4 -->
+                    <div class="city-card" data-region="north-america">
+                        <div class="city-image">
+                            <div class="city-placeholder">
+                                <i class="fas fa-city"></i>
+                            </div>
+                        </div>
+                        <div class="city-info">
+                            <h4 class="city-name">
+                                <i class="fas fa-map-marker-alt"></i>
+                                Toronto, Canada
+                            </h4>
+                            <p class="city-population">Population: 2.9M</p>
+                            <div class="city-stats">
+                                <span class="city-stat">
+                                    <i class="fas fa-lightbulb"></i> Lighting
+                                </span>
+                                <span class="city-stat">
+                                    <i class="fas fa-recycle"></i> Waste
+                                </span>
+                                <span class="city-stat">
+                                    <i class="fas fa-snowflake"></i> Climate
+                                </span>
+                            </div>
+                            <div class="city-metrics">
+                                <div class="metric">
+                                    <span class="metric-value">52%</span>
+                                    <span class="metric-label">Efficiency ↑</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value">$6.8M</span>
+                                    <span class="metric-label">Saved/year</span>
+                                </div>
+                            </div>
+                            <button class="city-btn">View Case Study</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    About <span class="title-accent">SmartCity</span>
+                </h2>
+                <p class="section-description">
+                    Pioneering the future of urban living through innovative IoT technology
+                </p>
+            </div>
+
+            <div class="about-content">
+                <div class="about-story">
+                    <div class="story-card">
+                        <div class="story-icon">
+                            <i class="fas fa-lightbulb"></i>
+                        </div>
+                        <h3>Our Mission</h3>
+                        <p>
+                            At SmartCity, we're on a mission to transform urban spaces into intelligent, 
+                            sustainable ecosystems. By harnessing the power of IoT technology, we empower 
+                            cities to become more efficient, livable, and environmentally responsible.
+                        </p>
+                    </div>
+
+                    <div class="story-card">
+                        <div class="story-icon">
+                            <i class="fas fa-eye"></i>
+                        </div>
+                        <h3>Our Vision</h3>
+                        <p>
+                            We envision a world where every city leverages real-time data and smart 
+                            technologies to enhance citizen experiences, reduce environmental impact, 
+                            and create thriving communities for generations to come.
+                        </p>
+                    </div>
+
+                    <div class="story-card">
+                        <div class="story-icon">
+                            <i class="fas fa-heart"></i>
+                        </div>
+                        <h3>Our Values</h3>
+                        <p>
+                            Innovation drives us forward. Sustainability guides our decisions. Collaboration 
+                            strengthens our solutions. We believe in creating technology that serves people, 
+                            protects the planet, and builds a better future.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-number" data-target="15">0</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                    </div>
+
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <i class="fas fa-globe-americas"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-number" data-target="500">0</div>
+                            <div class="stat-label">Cities Worldwide</div>
+                        </div>
+                    </div>
+
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <i class="fas fa-users"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-number" data-target="250">0</div>
+                            <div class="stat-label">Expert Team Members</div>
+                        </div>
+                    </div>
+
+                    <div class="stat-item">
+                        <div class="stat-icon">
+                            <i class="fas fa-award"></i>
+                        </div>
+                        <div class="stat-content">
+                            <div class="stat-number" data-target="50">0</div>
+                            <div class="stat-label">Industry Awards</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-cta">
+                    <h3>Ready to Transform Your City?</h3>
+                    <p>Join hundreds of cities worldwide in building a smarter, more sustainable future.</p>
+                    <div class="cta-buttons">
+                        <button class="btn-primary">
+                            <i class="fas fa-rocket"></i>
+                            Get Started Today
+                        </button>
+                        <button class="btn-secondary">
+                            <i class="fas fa-phone"></i>
+                            Schedule a Demo
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">
+                    Trusted by <span class="title-accent">Cities Worldwide</span>
+                </h2>
+                <p class="section-description">
+                    See how Smart IoT is transforming urban living around the globe
+                </p>
+            </div>
+            
+            <div class="testimonials-carousel">
+                <button class="carousel-btn prev-btn" aria-label="Previous testimonial">
+                    <i class="fas fa-chevron-left"></i>
+                </button>
+                
+                <div class="testimonials-track">
+                    <!-- Testimonial 1 -->
+                    <article class="testimonial-card active">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "SmartCity's traffic management system reduced our congestion by 45% in just 
+                            six months. The ROI was incredible, and citizens are happier than ever."
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <div class="author-info">
+                                <div class="author-name">Sarah Johnson</div>
+                                <div class="author-title">Transportation Director</div>
+                                <div class="author-org">
+                                    <i class="fas fa-building"></i>
+                                    City of Austin, TX
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </article>
+
+                    <!-- Testimonial 2 -->
+                    <article class="testimonial-card">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "The smart lighting system has transformed our city's energy profile. We're 
+                            saving 60% on energy costs while improving public safety significantly."
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <div class="author-info">
+                                <div class="author-name">Michael Chen</div>
+                                <div class="author-title">Chief Sustainability Officer</div>
+                                <div class="author-org">
+                                    <i class="fas fa-building"></i>
+                                    Singapore Smart Nation
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </article>
+
+                    <!-- Testimonial 3 -->
+                    <article class="testimonial-card">
+                        <div class="quote-icon">
+                            <i class="fas fa-quote-left"></i>
+                        </div>
+                        <p class="testimonial-text">
+                            "Smart waste management has revolutionized our operations. Collection routes 
+                            are optimized, costs are down 40%, and our city has never been cleaner."
+                        </p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <div class="author-info">
+                                <div class="author-name">Emma Williams</div>
+                                <div class="author-title">Public Works Manager</div>
+                                <div class="author-org">
+                                    <i class="fas fa-building"></i>
+                                    City of Barcelona, Spain
+                                </div>
+                            </div>
+                        </div>
+                        <div class="testimonial-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </article>
+                </div>
+                
+                <button class="carousel-btn next-btn" aria-label="Next testimonial">
+                    <i class="fas fa-chevron-right"></i>
+                </button>
+            </div>
+            
+            <div class="carousel-indicators">
+                <button class="indicator active" data-index="0" aria-label="Go to testimonial 1"></button>
+                <button class="indicator" data-index="1" aria-label="Go to testimonial 2"></button>
+                <button class="indicator" data-index="2" aria-label="Go to testimonial 3"></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-wave">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+            </svg>
+        </div>
+        
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <div class="footer-logo">
+                        <i class="fas fa-city"></i>
+                        <span>SmartCity</span>
+                    </div>
+                    <p class="footer-tagline">
+                        Building intelligent, sustainable cities for a better tomorrow.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#impact">Impact</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Case Studies</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4 class="footer-title">Solutions</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Traffic Management</a></li>
+                        <li><a href="#">Waste Management</a></li>
+                        <li><a href="#">Smart Lighting</a></li>
+                        <li><a href="#">Air Quality</a></li>
+                        <li><a href="#">Parking Solutions</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4 class="footer-title">Stay Connected</h4>
+                    <p class="newsletter-text">
+                        Subscribe to our newsletter for the latest updates
+                    </p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Enter your email" required aria-label="Email address">
+                        <button type="submit" aria-label="Subscribe">
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-divider"></div>
+                <div class="footer-bottom-content">
+                    <p>&copy; 2025 SmartCity IoT Platform. All rights reserved.</p>
+                    <div class="footer-legal">
+                        <a href="#">Privacy Policy</a>
+                        <span>•</span>
+                        <a href="#">Terms of Service</a>
+                        <span>•</span>
+                        <a href="#">Cookie Policy</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <i class="fas fa-rocket"></i>
+        <svg class="progress-ring" width="60" height="60">
+            <circle class="progress-ring-circle" stroke="url(#gradient)" stroke-width="3" fill="transparent" r="27" cx="30" cy="30"></circle>
+            <defs>
+                <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:1" />
+                    <stop offset="100%" style="stop-color:#a855f7;stop-opacity:1" />
+                </linearGradient>
+            </defs>
+        </svg>
+    </button>
+
+    <!-- AI Chatbot -->
+    <div class="chatbot-container" id="chatbot">
+        <button class="chatbot-toggle" id="chatbotToggle" aria-label="Toggle chatbot">
+            <i class="fas fa-comments"></i>
+            <span class="chatbot-badge">1</span>
+        </button>
+        
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                <div class="chatbot-avatar">
+                    <i class="fas fa-robot"></i>
+                </div>
+                <div class="chatbot-info">
+                    <h4>Citi AI Assistant</h4>
+                    <span class="chatbot-status">
+                        <span class="status-dot"></span> Online
+                    </span>
+                </div>
+                <button class="chatbot-close" id="chatbotClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="chatbot-messages" id="chatbotMessages">
+                <div class="chat-message bot">
+                    <div class="message-avatar">
+                        <i class="fas fa-robot"></i>
+                    </div>
+                    <div class="message-content">
+                        <p>Hi! I'm Citi, your Smart City AI assistant. How can I help you today?</p>
+                        <div class="message-time">Just now</div>
+                    </div>
+                </div>
+                
+                <div class="quick-replies">
+                    <button class="quick-reply">Tell me about features</button>
+                    <button class="quick-reply">Calculate ROI</button>
+                    <button class="quick-reply">Case studies</button>
+                    <button class="quick-reply">Contact sales</button>
+                </div>
+            </div>
+            
+            <div class="chatbot-input">
+                <input type="text" id="chatbotInput" placeholder="Type your message..." />
+                <button id="chatbotSend">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Theme Customizer -->
+    <div class="theme-customizer" id="themeCustomizer">
+        <button class="customizer-toggle" id="customizerToggle" aria-label="Toggle theme customizer">
+            <i class="fas fa-palette"></i>
+        </button>
+        
+        <div class="customizer-panel" id="customizerPanel">
+            <div class="customizer-header">
+                <h4>
+                    <i class="fas fa-paint-brush"></i>
+                    Customize Theme
+                </h4>
+                <button class="customizer-close" id="customizerClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            
+            <div class="customizer-content">
+                <div class="customizer-section">
+                    <h5>Primary Color</h5>
+                    <div class="color-picker">
+                        <button class="color-option" data-color="#00d4ff" style="background: #00d4ff"></button>
+                        <button class="color-option" data-color="#a855f7" style="background: #a855f7"></button>
+                        <button class="color-option" data-color="#06b6d4" style="background: #06b6d4"></button>
+                        <button class="color-option" data-color="#10b981" style="background: #10b981"></button>
+                        <button class="color-option" data-color="#f59e0b" style="background: #f59e0b"></button>
+                        <button class="color-option" data-color="#ef4444" style="background: #ef4444"></button>
+                    </div>
+                </div>
+                
+                <div class="customizer-section">
+                    <h5>Animation Speed</h5>
+                    <div class="speed-options">
+                        <button class="speed-btn" data-speed="slow">
+                            <i class="fas fa-turtle"></i> Slow
+                        </button>
+                        <button class="speed-btn active" data-speed="normal">
+                            <i class="fas fa-walking"></i> Normal
+                        </button>
+                        <button class="speed-btn" data-speed="fast">
+                            <i class="fas fa-running"></i> Fast
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="customizer-section">
+                    <h5>Accessibility</h5>
+                    <label class="toggle-switch">
+                        <input type="checkbox" id="reducedMotion">
+                        <span class="toggle-slider"></span>
+                        <span class="toggle-label">Reduced Motion</span>
+                    </label>
+                    <label class="toggle-switch">
+                        <input type="checkbox" id="highContrast">
+                        <span class="toggle-slider"></span>
+                        <span class="toggle-label">High Contrast</span>
+                    </label>
+                </div>
+                
+                <button class="reset-btn" id="resetTheme">
+                    <i class="fas fa-undo"></i>
+                    Reset to Default
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Achievement Notification -->
+    <div class="achievement-notification" id="achievementNotification">
+        <div class="achievement-icon">
+            <i class="fas fa-trophy"></i>
+        </div>
+        <div class="achievement-content">
+            <h5 class="achievement-title">Achievement Unlocked!</h5>
+            <p class="achievement-desc">Explorer: Visited all sections</p>
+        </div>
+    </div>
+
+    <!-- Progress Tracker -->
+    <div class="progress-tracker" id="progressTracker">
+        <div class="progress-header">
+            <span>Site Exploration</span>
+            <span class="progress-percentage">0%</span>
+        </div>
+        <div class="progress-bar-container">
+            <div class="progress-bar-fill" id="progressBarFill"></div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
